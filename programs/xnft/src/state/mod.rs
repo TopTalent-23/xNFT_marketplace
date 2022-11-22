@@ -17,6 +17,8 @@ mod access;
 mod install;
 mod parameters;
 mod review;
+#[cfg(any(test, feature = "cli"))]
+mod serialization;
 mod xnft;
 
 pub use self::xnft::*; // use `self::` prefix to remove crate vs module ambiguity during builds
