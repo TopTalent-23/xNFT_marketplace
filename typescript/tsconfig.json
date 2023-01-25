@@ -1,15 +1,10 @@
 {
+  "extends": "./tsconfig.base.json",
   "compilerOptions": {
-    "target": "es2016",
-    "module": "commonjs",
-    "declaration": true,
-    "outDir": "./dist",
-    "esModuleInterop": true,
-    "forceConsistentCasingInFileNames": true,
-    "strict": true,
-    "noUnusedLocals": true,
-    "noUnusedParameters": true,
-    "skipLibCheck": true
-  },
-  "include": ["./src/**/*.ts"]
+    "moduleResolution": "node",
+    "module": "es2022",
+    "target": "es2019",
+    "rootDir": "./src",
+    "outDir": "./dist/esm/"
+  }
 }
